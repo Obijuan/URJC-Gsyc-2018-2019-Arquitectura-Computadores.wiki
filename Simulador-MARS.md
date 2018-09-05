@@ -22,15 +22,22 @@ sudo apt-get install default-jdk
 
 * **Configución**: 
 
-Es necesario editar el fichero **/etc/java-11-openjdk/accessibility.properties**. Lo podemos hacer ejecutando desde el terminal este comando:
+Es necesario editar el fichero **/etc/java-11-openjdk/accessibility.properties**. Lo podemos hacer ejecutando desde el terminal con este comando:
 
 ```
 sudo gedit /etc/java-11-openjdk/accessibility.properties
 ```
 
-* **Descargar el fichero** [Mars4_5.jar](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/raw/master/wiki/I1/Downloads/Mars4_5.jar), que tiene la versión 4.5 de MARS, que será el que usemos en el laboratorio
+Y añadimos el **carácter #** delante de la siguiente línea para comentarlo
 
-* **Editar fichero 
+```
+assistive_technologies=org.GNOME.Accessibility.AtkWrapper
+```
+Grabamos el ficheros pinchando en **SAVE**
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/raw/master/wiki/I1/mars-03.gif)
+
+* **Descargar el fichero** [Mars4_5.jar](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/raw/master/wiki/I1/Downloads/Mars4_5.jar), que tiene la versión 4.5 de MARS, que será el que usemos en el laboratorio
 
 # Probando un programa hola mundo
 
