@@ -1,1 +1,10 @@
-Welcome to the URJC-Gsyc-2018-2019-Arquitectura-Computadores wiki!
+# Simulador MARS
+
+En esta asignatura trabajaremos con el [procesador MIPS](https://es.wikipedia.org/wiki/MIPS_(procesador)), aprendiendo a programarlo en **ensamblador** para comprender su **arquitectura interna**
+
+Los programas los ejecutaremos en el [simulador MARS](http://courses.missouristate.edu/KenVollmar/mars/), que es **libre** y **multiplataforma**
+
+
+
+
+
