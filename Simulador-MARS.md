@@ -39,5 +39,21 @@ Grabamos el ficheros pinchando en **SAVE**
 
 * **Descargar el fichero** [Mars4_5.jar](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/raw/master/wiki/I1/Downloads/Mars4_5.jar), que tiene la versión 4.5 de MARS, que será el que usemos en el laboratorio
 
+* **Abrir un terminal y arrancarlo**
+
+Abrimos un **terminal dentro** de la carpeta donde tenemos el simulador descargado y ejecutamos el **siguiente comando** para lanzarlo:
+
+```
+java -jar Mars4.5.jar
+```
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/raw/master/wiki/I1/mars-5.gif)
+
+A los pocos segundos nos aparecerá una **pantalla** como esta:
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/raw/master/wiki/I1/mars-04.png)
+
+¡Ya tenemos el entorno listo para aprender MIPS! :-)
+
 # Probando un programa hola mundo
 
