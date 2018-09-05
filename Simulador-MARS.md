@@ -14,6 +14,10 @@ Los programas los ejecutaremos en el [simulador MARS](http://courses.missourista
 
 # Instalación del MARS en Ubuntu GNU/Linux 18.04
 
+En los [laboratorios de Linux](https://labs.gsyc.urjc.es/) de la **ETSIT** de la **URJC** ya está todo listo para ejecutar el entorno MARS. Si estás haciendo las prácticas en ests laboratorios pasa al siguiente apartado
+
+Si por el contrario estás en tu casa y quieres instalar MARS en ubuntu, continúa leyendo
+
 Los pasos para instalar MARS en máquinas **Ubuntu 18.04** son los siguientes:
 
 * **Instalar Java 10**
