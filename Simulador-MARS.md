@@ -4,6 +4,7 @@
 
 * [Introducción](#introducci%C3%B3n)
 * [Instalación del MARS en ubuntu GNU/Linux 18.04](#instalaci%C3%B3n-del-mars-en-ubuntu-gnulinux-1804)
+* [Probando un programa hola mundo](#probando-un-programa-hola-mundo)
 
 # Introducción
 
