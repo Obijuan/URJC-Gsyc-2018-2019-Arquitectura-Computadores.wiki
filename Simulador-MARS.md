@@ -7,7 +7,8 @@
 * [Probando un programa hola mundo](#probando-un-programa-hola-mundo)
 * [Reto 1: Modificar el texto a imprimir](#reto-1-modificar-el-texto-a-imprimir)
 * [Autores](#autores)
-* []()
+* [Licencia](#licencia)
+* [Enlaces](#enlaces)
 
 # Introducción
 
