@@ -12,5 +12,25 @@ Los programas los ejecutaremos en el [simulador MARS](http://courses.missourista
 
 # Instalación del MARS en Ubuntu GNU/Linux 18.04
 
+Los pasos para instalar MARS en máquinas **Ubuntu 18.04** son los siguientes:
+
+* **Instalar Java 10**
+
+```
+sudo apt-get install default-jdk
+```
+
+* **Configución**: 
+
+Es necesario editar el fichero **/etc/java-11-openjdk/accessibility.properties**. Lo podemos hacer ejecutando desde el terminal este comando:
+
+```
+sudo gedit /etc/java-11-openjdk/accessibility.properties
+```
+
+* **Descargar el fichero** [Mars4_5.jar](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/raw/master/wiki/I1/Downloads/Mars4_5.jar), que tiene la versión 4.5 de MARS, que será el que usemos en el laboratorio
+
+* **Editar fichero 
+
 # Probando un programa hola mundo
 
