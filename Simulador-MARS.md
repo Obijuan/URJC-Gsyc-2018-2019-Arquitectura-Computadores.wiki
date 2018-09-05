@@ -63,7 +63,7 @@ A los pocos segundos nos aparecerá una **pantalla** como esta:
 
 # Probando un programa hola mundo
 
-Desde los ordenadores del laboratorio de Linux de la ETSIT-URJC, lo primero que debes hacer es **descargar el fichero** [Mars4_5.jar](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/raw/master/wiki/I1/Downloads/Mars4_5.jar), abrir un terminal en el lugar donde lo tengas guardado y ejecutar el comando:
+Desde los ordenadores del [laboratorio de Linux de la ETSIT-URJC](https://labs.gsyc.urjc.es/), lo primero que debes hacer es **descargar el fichero** [Mars4_5.jar](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/raw/master/wiki/I1/Downloads/Mars4_5.jar), abrir un terminal en el lugar donde lo tengas guardado y ejecutar el comando:
 
 ```
 java -jar Mars4.5.jar
