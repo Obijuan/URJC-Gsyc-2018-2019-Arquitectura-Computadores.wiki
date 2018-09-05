@@ -139,7 +139,7 @@ Normalmente, para probar nuestros programas tendremos que **ejecutarlos varias v
 # Autores
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
-* [Katia ]()
+* [Katia Leal Algara ](https://gsyc.urjc.es/~katia/)
 
 ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/logos-urjc-gsyc-peloto-jderobot.png)
 
