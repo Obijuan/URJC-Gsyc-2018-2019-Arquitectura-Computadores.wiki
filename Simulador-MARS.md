@@ -134,4 +134,5 @@ Normalmente, para probar nuestros programas tendremos que **ejecutarlos varias v
 
 ¿Serás capaz de **modificar el programa** hola mundo para que saque por pantalla **otra cadena diferente** en vez de la actual?
 
-![]()
+![](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/raw/master/wiki/I1/mars-11.png)
+
