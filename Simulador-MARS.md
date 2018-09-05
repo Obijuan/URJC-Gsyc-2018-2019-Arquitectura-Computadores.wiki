@@ -14,7 +14,7 @@ Los programas los ejecutaremos en el [simulador MARS](http://courses.missourista
 
 # Instalación del MARS en Ubuntu GNU/Linux 18.04
 
-En los [laboratorios de Linux](https://labs.gsyc.urjc.es/) de la **ETSIT** de la **URJC** ya está todo listo para ejecutar el entorno MARS. Si estás haciendo las prácticas en ests laboratorios pasa al [siguiente apartado](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/wiki/Simulador-MARS#probando-un-programa-hola-mundo)
+En los [laboratorios de Linux](https://labs.gsyc.urjc.es/) de la **ETSIT** de la **URJC** ya está todo listo para ejecutar el entorno MARS. Si estás haciendo las prácticas en este laboratorios pasa al [siguiente apartado](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/wiki/Simulador-MARS#probando-un-programa-hola-mundo)
 
 Si por el contrario estás con **tu ordenador** y quieres instalar MARS en **ubuntu**, continúa leyendo
 
