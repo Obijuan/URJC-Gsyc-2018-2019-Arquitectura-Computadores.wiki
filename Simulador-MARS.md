@@ -110,3 +110,23 @@ Podemos volver a la pestaña donde estaba nuestro **programa original** pinchand
 ```
 Assemble: operation completed successfully.
 ```
+
+* **Paso 4**: Ejecutar el programa
+
+Para ejecutar el programa pinchamos en el botón de **Run** en la parte superior. En la parte inferior nos aparecen** dos mensajes**, uno que lo ha generado **nuestro programa**, y otro del simulador indicando que el **programa se ha terminado de ejecutar**
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/raw/master/wiki/I1/mars-9.gif)
+
+Sí, efectivamente, este programa Hola mundo **saca por pantalla** la cadena: 
+
+```
+Hola Mundo en MIPS32
+```
+¡Hemos ejecutado nuestro primer programa en el procesador MIPS!
+
+* **Paso 5**: Volver a ejecutar el programa
+
+Normalmente, para probar nuestros programas tendremos que **ejecutarlos varias veces**. Para volver a ejecutarlo **borramos la consola** inferior (opcional) pulsando el **botón Clear**. A continuación pinchamos en el **botón RESET MIPS**, en la parte superior, y volvemos a **ejecutar el programa** como en el paso anterior
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/raw/master/wiki/I1/mars-10.gif)
+
