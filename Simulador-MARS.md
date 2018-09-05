@@ -122,7 +122,7 @@ Sí, efectivamente, este programa Hola mundo **saca por pantalla** la cadena:
 ```
 Hola Mundo en MIPS32
 ```
-¡Hemos ejecutado nuestro primer programa en el procesador MIPS!
+**¡Hemos ejecutado nuestro primer programa en el procesador MIPS!**
 
 * **Paso 5**: Volver a ejecutar el programa
 
