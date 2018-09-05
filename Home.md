@@ -5,6 +5,8 @@ En esta asignatura trabajaremos con el [procesador MIPS](https://es.wikipedia.or
 Los programas los ejecutaremos en el [simulador MARS](http://courses.missouristate.edu/KenVollmar/mars/), que es **libre** y **multiplataforma**
 
 
+## Instalación del MARS en Ubuntu GNU/Linux 18.04
 
+## Probando un programa hola mundo
 
 
