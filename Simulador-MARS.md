@@ -95,3 +95,9 @@ syscall
 
 Usando la opción **File/Open** abrimos el fichero **hola_mundo.asm**
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/raw/master/wiki/I1/mars-7.gif)
+
+* **Paso 3**: Ensamblamos el programa
+
+Esta acción **analiza** el programa en **ensamblador** y genera el **código máquina**. Esto ya lo veremos, pero el código máquina es el verdadero programa que entiende el procesador, y que se **almacena en memoria**
+
