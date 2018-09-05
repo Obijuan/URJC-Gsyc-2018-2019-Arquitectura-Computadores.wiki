@@ -69,4 +69,5 @@ Desde los ordenadores del laboratorio de Linux de la ETSIT-URJC, lo primero que 
 java -jar Mars4.5.jar
 ```
 
-![]()
+![](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/raw/master/wiki/I1/mars-6.gif)
+
