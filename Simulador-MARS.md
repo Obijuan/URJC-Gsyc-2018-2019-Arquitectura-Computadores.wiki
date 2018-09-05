@@ -1,4 +1,10 @@
-# Introducción MARS
+![](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/raw/master/wiki/I1/mars-01.png)
+
+# Contenido
+
+(TODO)
+
+# Introducción
 
 En esta asignatura trabajaremos con el [procesador MIPS](https://es.wikipedia.org/wiki/MIPS_(procesador)), aprendiendo a programarlo en **ensamblador** para comprender su **arquitectura interna**
 
