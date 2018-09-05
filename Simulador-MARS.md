@@ -117,7 +117,7 @@ Assemble: operation completed successfully.
 
 * **Paso 4**: Ejecutar el programa
 
-Para ejecutar el programa pinchamos en el botón de **Run** en la parte superior. En la parte inferior nos aparecen** dos mensajes**, uno que lo ha generado **nuestro programa**, y otro del simulador indicando que el **programa se ha terminado de ejecutar**
+Para ejecutar el programa pinchamos en el botón de **Run** en la parte superior. En la parte inferior nos aparecen **dos mensajes**, uno que lo ha generado **nuestro programa**, y otro del simulador indicando que el **programa se ha terminado de ejecutar**
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/raw/master/wiki/I1/mars-9.gif)
 
