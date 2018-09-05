@@ -157,5 +157,6 @@ Normalmente, para probar nuestros programas tendremos que **ejecutarlos varias v
 * [Procesador MIPS (Wikipedia)](https://es.wikipedia.org/wiki/MIPS_(procesador))
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
 * [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
+* [Laboratorios de Linux de la URJC](https://labs.gsyc.urjc.es/)
 
 
