@@ -73,5 +73,25 @@ java -jar Mars4.5.jar
 
 Todavía **NO lo sabemos manejar**, ni sabemos nada del **procesador MIPS**, pero vamos a **ejecutar nuestro primer programa** para comprobar que todo está funcionando, y familiarizarnos un poco con el entorno
 
-* **Paso 1:** Descargar el fichero en ensamblador con el programa hola mundo: [hola_mundo.asm](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/raw/master/wiki/I1/Downloads/hola_mundo.asm) 
+* **Paso 1:** Descargar el fichero en ensamblador con el programa hola mundo: [hola_mundo.asm](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/raw/master/wiki/I1/Downloads/hola_mundo.asm) (Pulsar botón derecha y la opción "Save Link as...")
+
+El **programa** es este:
+
+```
+# Mi programa hola mundo
+# Esto son comentarios
+.data
+str:
+.asciiz "Hola Mundo en MIPS32\n"
+.text
+main: la $a0, str
+li $v0, 4
+syscall
+li $v0, 10
+syscall
+```
+
+* **Paso 2**: Abrir el fichero desde el entorno
+
+Usando la opción **File/Open** abrimos el fichero **hola_mundo.asm**
 
