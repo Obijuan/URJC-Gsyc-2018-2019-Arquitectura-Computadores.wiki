@@ -75,6 +75,10 @@ java -jar Mars4.5.jar
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/raw/master/wiki/I1/mars-6.gif)
 
+También lo puedes abrir **SIN** necesidad de usar **el terminal**. Sitúate sobre el fichero **Mars4.5.jar** y con el **botón derecho** accede a sus propiedades. En la pestaña de **permisos** activa la casilla que pone "Permitir la ejecución del programa" (Allow executing file as program). Cierra la ventana y haz **doble click** sobre el fichero 
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/raw/master/wiki/I1/mars-12.gif)
+
 Todavía **NO lo sabemos manejar**, ni sabemos nada del **procesador MIPS**, pero vamos a **ejecutar nuestro primer programa** para comprobar que todo está funcionando, y familiarizarnos un poco con el entorno
 
 * **Paso 1:** Descargar el fichero en ensamblador con el programa hola mundo: [hola_mundo.asm](https://github.com/Obijuan/URJC-Gsyc-2018-2019-Arquitectura-Computadores/raw/master/wiki/I1/Downloads/hola_mundo.asm) (Pulsar el botón derecho y la opción "Save Link as...")
